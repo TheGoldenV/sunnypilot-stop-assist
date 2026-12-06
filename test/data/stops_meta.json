@@ -1,0 +1,711 @@
+{
+"source": "15 drives, 2026-11, Hyundai Elantra CN7 (EU), sunnypilot release-mici",
+"window_s": [
+-40,
+10
+],
+"stops": [
+{
+"route": "0000025a--a55b844c5a",
+"v_max": 14.8,
+"lead_at_stop": true,
+"first_brake_rel": -11.903451627000322
+},
+{
+"route": "0000025a--a55b844c5a",
+"v_max": 15.2,
+"lead_at_stop": false,
+"first_brake_rel": -11.900036795001142
+},
+{
+"route": "0000025a--a55b844c5a",
+"v_max": 15.2,
+"lead_at_stop": true,
+"first_brake_rel": -11.999403683999844
+},
+{
+"route": "0000025a--a55b844c5a",
+"v_max": 18.2,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "0000025a--a55b844c5a",
+"v_max": 13.8,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "0000025a--a55b844c5a",
+"v_max": 14.0,
+"lead_at_stop": false,
+"first_brake_rel": -6.701078707001216
+},
+{
+"route": "0000025a--a55b844c5a",
+"v_max": 7.7,
+"lead_at_stop": false,
+"first_brake_rel": -3.7002334970002266
+},
+{
+"route": "0000025a--a55b844c5a",
+"v_max": 17.6,
+"lead_at_stop": true,
+"first_brake_rel": -11.900503233999189
+},
+{
+"route": "0000025a--a55b844c5a",
+"v_max": 9.5,
+"lead_at_stop": true,
+"first_brake_rel": -5.599292757999137
+},
+{
+"route": "0000025b--24ece71c5c",
+"v_max": 18.9,
+"lead_at_stop": false,
+"first_brake_rel": -11.899834551000822
+},
+{
+"route": "0000025b--24ece71c5c",
+"v_max": 5.2,
+"lead_at_stop": false,
+"first_brake_rel": -11.900131577000138
+},
+{
+"route": "0000025b--24ece71c5c",
+"v_max": 10.4,
+"lead_at_stop": true,
+"first_brake_rel": -8.900819769000009
+},
+{
+"route": "0000025b--24ece71c5c",
+"v_max": 10.4,
+"lead_at_stop": true,
+"first_brake_rel": -11.900158297001326
+},
+{
+"route": "0000025b--24ece71c5c",
+"v_max": 10.4,
+"lead_at_stop": false,
+"first_brake_rel": -11.996402507000312
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 8.1,
+"lead_at_stop": true,
+"first_brake_rel": -6.501695798000014
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 13.7,
+"lead_at_stop": true,
+"first_brake_rel": -11.899728149999987
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 5.4,
+"lead_at_stop": true,
+"first_brake_rel": -10.398679795000021
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 14.2,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 10.7,
+"lead_at_stop": true,
+"first_brake_rel": -10.100722954000048
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 5.9,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 6.6,
+"lead_at_stop": true,
+"first_brake_rel": -11.998736384999916
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 6.0,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 6.0,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 4.8,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 5.3,
+"lead_at_stop": true,
+"first_brake_rel": -8.800155442999994
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 5.2,
+"lead_at_stop": true,
+"first_brake_rel": -11.799966322000046
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 6.2,
+"lead_at_stop": true,
+"first_brake_rel": -11.900594139000077
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 7.6,
+"lead_at_stop": true,
+"first_brake_rel": -7.5010766259999855
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 7.6,
+"lead_at_stop": true,
+"first_brake_rel": -11.99961763400006
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 13.7,
+"lead_at_stop": true,
+"first_brake_rel": -11.20036660400001
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 17.5,
+"lead_at_stop": true,
+"first_brake_rel": -7.299523648000104
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 16.4,
+"lead_at_stop": true,
+"first_brake_rel": -11.999259458000097
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 6.9,
+"lead_at_stop": true,
+"first_brake_rel": -5.899906963000149
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 5.9,
+"lead_at_stop": true,
+"first_brake_rel": -11.899198827999953
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 8.6,
+"lead_at_stop": true,
+"first_brake_rel": -8.999036182000054
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 6.6,
+"lead_at_stop": true,
+"first_brake_rel": -9.200144576999946
+},
+{
+"route": "0000025c--15e018ac8e",
+"v_max": 6.6,
+"lead_at_stop": false,
+"first_brake_rel": -11.90089127400006
+},
+{
+"route": "00000261--bdae93c5ee",
+"v_max": 16.1,
+"lead_at_stop": true,
+"first_brake_rel": -7.020389776999764
+},
+{
+"route": "00000262--2f1359b232",
+"v_max": 6.5,
+"lead_at_stop": true,
+"first_brake_rel": -6.129869772999882
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 7.6,
+"lead_at_stop": true,
+"first_brake_rel": -11.929071192999999
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 7.9,
+"lead_at_stop": true,
+"first_brake_rel": -11.490118224999947
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 7.5,
+"lead_at_stop": true,
+"first_brake_rel": -10.799964943999953
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 6.1,
+"lead_at_stop": true,
+"first_brake_rel": -11.929913484999986
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 10.7,
+"lead_at_stop": false,
+"first_brake_rel": -11.931662756000037
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 4.8,
+"lead_at_stop": true,
+"first_brake_rel": -11.919931037999959
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 5.2,
+"lead_at_stop": false,
+"first_brake_rel": -9.829802782000002
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 5.2,
+"lead_at_stop": false,
+"first_brake_rel": -11.29977992299996
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 11.5,
+"lead_at_stop": true,
+"first_brake_rel": -9.132210939999936
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 13.8,
+"lead_at_stop": false,
+"first_brake_rel": -9.670334248000017
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 13.8,
+"lead_at_stop": true,
+"first_brake_rel": -11.949411142999907
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 7.3,
+"lead_at_stop": false,
+"first_brake_rel": -10.81983308100007
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 19.4,
+"lead_at_stop": true,
+"first_brake_rel": -11.97884073399996
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 4.5,
+"lead_at_stop": true,
+"first_brake_rel": -10.300697540000101
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 4.5,
+"lead_at_stop": true,
+"first_brake_rel": -11.979027950999807
+},
+{
+"route": "00000263--98d6b81b83",
+"v_max": 8.5,
+"lead_at_stop": true,
+"first_brake_rel": -10.900366678999944
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 9.8,
+"lead_at_stop": false,
+"first_brake_rel": -9.09899459899998
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 10.9,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 11.2,
+"lead_at_stop": true,
+"first_brake_rel": -0.4999369969999634
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 10.8,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 6.9,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 8.6,
+"lead_at_stop": true,
+"first_brake_rel": -6.199605740000038
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 8.6,
+"lead_at_stop": true,
+"first_brake_rel": -11.999529108000047
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 9.4,
+"lead_at_stop": true,
+"first_brake_rel": -2.5999727959999746
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 11.0,
+"lead_at_stop": true,
+"first_brake_rel": -1.0005150389999926
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 4.2,
+"lead_at_stop": true,
+"first_brake_rel": -4.999946246000036
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 5.1,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 4.5,
+"lead_at_stop": true,
+"first_brake_rel": -2.7988082839999606
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 6.1,
+"lead_at_stop": true,
+"first_brake_rel": -4.899524494999923
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 10.3,
+"lead_at_stop": true,
+"first_brake_rel": -8.099966505999873
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 10.3,
+"lead_at_stop": true,
+"first_brake_rel": -10.799934173999873
+},
+{
+"route": "00000266--063ce4cb53",
+"v_max": 6.3,
+"lead_at_stop": false,
+"first_brake_rel": -11.900255058000084
+},
+{
+"route": "00000267--32cfd9c2a8",
+"v_max": 8.1,
+"lead_at_stop": false,
+"first_brake_rel": -4.601338151000164
+},
+{
+"route": "00000267--32cfd9c2a8",
+"v_max": 11.8,
+"lead_at_stop": true,
+"first_brake_rel": -5.600080741999591
+},
+{
+"route": "00000267--32cfd9c2a8",
+"v_max": 16.9,
+"lead_at_stop": true,
+"first_brake_rel": -9.499074774000292
+},
+{
+"route": "00000267--32cfd9c2a8",
+"v_max": 12.6,
+"lead_at_stop": false,
+"first_brake_rel": -11.499371419999989
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 5.8,
+"lead_at_stop": false,
+"first_brake_rel": -11.896782992000226
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 5.6,
+"lead_at_stop": true,
+"first_brake_rel": -10.700372704000074
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 4.3,
+"lead_at_stop": false,
+"first_brake_rel": -8.602956280999933
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 11.1,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 11.0,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 12.6,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 11.1,
+"lead_at_stop": false,
+"first_brake_rel": -2.5992100300009042
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 11.0,
+"lead_at_stop": false,
+"first_brake_rel": -9.000037699999666
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 11.2,
+"lead_at_stop": true,
+"first_brake_rel": -7.80032670699984
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 10.1,
+"lead_at_stop": false,
+"first_brake_rel": -1.000231251000514
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 16.6,
+"lead_at_stop": false,
+"first_brake_rel": -6.300056931999279
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 11.6,
+"lead_at_stop": false,
+"first_brake_rel": -11.999741236999398
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 13.8,
+"lead_at_stop": true,
+"first_brake_rel": -11.999824301999979
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 11.0,
+"lead_at_stop": true,
+"first_brake_rel": -11.899913957000535
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 15.3,
+"lead_at_stop": false,
+"first_brake_rel": -3.199805064999964
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 15.3,
+"lead_at_stop": false,
+"first_brake_rel": -11.902698906998921
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 11.0,
+"lead_at_stop": false,
+"first_brake_rel": -6.0030261049996625
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 11.1,
+"lead_at_stop": false,
+"first_brake_rel": -4.3996018179987
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 12.5,
+"lead_at_stop": false,
+"first_brake_rel": -9.800075940998795
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 6.7,
+"lead_at_stop": false,
+"first_brake_rel": -6.199972635000449
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 4.5,
+"lead_at_stop": false,
+"first_brake_rel": -3.4985525219999545
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 4.5,
+"lead_at_stop": false,
+"first_brake_rel": -10.999305466000806
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 6.0,
+"lead_at_stop": false,
+"first_brake_rel": -1.500737427999411
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 10.9,
+"lead_at_stop": true,
+"first_brake_rel": -7.000421225999162
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 4.9,
+"lead_at_stop": true,
+"first_brake_rel": -1.3000273350007774
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 5.2,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 7.1,
+"lead_at_stop": true,
+"first_brake_rel": -6.000182687999768
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 14.9,
+"lead_at_stop": false,
+"first_brake_rel": -11.900918286000888
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 13.8,
+"lead_at_stop": false,
+"first_brake_rel": -11.999374121998699
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 18.1,
+"lead_at_stop": false,
+"first_brake_rel": -7.9002824910003255
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 15.1,
+"lead_at_stop": true,
+"first_brake_rel": null
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 7.5,
+"lead_at_stop": true,
+"first_brake_rel": -9.800011207000352
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 14.7,
+"lead_at_stop": true,
+"first_brake_rel": -11.899364113000047
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 18.3,
+"lead_at_stop": true,
+"first_brake_rel": -11.900090365999858
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 29.5,
+"lead_at_stop": true,
+"first_brake_rel": -11.999450878000061
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 13.6,
+"lead_at_stop": true,
+"first_brake_rel": -11.99981295300131
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 12.1,
+"lead_at_stop": true,
+"first_brake_rel": -0.6994497009982297
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 12.1,
+"lead_at_stop": true,
+"first_brake_rel": -11.4998084559993
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 6.3,
+"lead_at_stop": false,
+"first_brake_rel": -11.999985379999998
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 9.1,
+"lead_at_stop": true,
+"first_brake_rel": -8.39936098399994
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 9.1,
+"lead_at_stop": true,
+"first_brake_rel": -11.901612757999828
+},
+{
+"route": "00000268--4672d0046f",
+"v_max": 6.1,
+"lead_at_stop": false,
+"first_brake_rel": -11.999949187998936
+}
+]
+}

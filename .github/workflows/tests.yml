@@ -1,0 +1,25 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy
+      - name: Unit tests (Stop Assist logic)
+        run: python test/test_stop_assist.py
+      - name: Settings page server
+        run: python test/test_server.py
+      - name: Replay of 117 recorded stops (safety rules)
+        run: python test/test_replay_safety.py
+      - name: Patch applies to the stock planner
+        run: |
+          cp patch/longitudinal_planner.py.stock /tmp/lp.py
+          patch /tmp/lp.py patch/stop_assist_hook.diff
+          cmp /tmp/lp.py patch/longitudinal_planner.py
+          python -m py_compile patch/longitudinal_planner.py
+      - name: Shell scripts parse
+        run: bash -n install.sh && bash -n boot.sh

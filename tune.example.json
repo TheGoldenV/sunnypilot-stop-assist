@@ -1,0 +1,10 @@
+{
+ "StopAssistEnabled": false,
+ "StopAssistStartDecel": 1.3,
+ "StopAssistMaxDecel": 2.5,
+ "StopAssistGapM": 7.5,
+ "StopAssistConfirmS": 0.7,
+ "StopAssistHoldS": 2.5,
+ "StopAssistEarly": true,
+ "StopAssistEarlyDecel": 1.15
+}

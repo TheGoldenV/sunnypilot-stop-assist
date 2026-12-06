@@ -1,0 +1,43 @@
+--- longitudinal_planner.py.stock
++++ longitudinal_planner.py
+@@ -66,6 +66,22 @@
+     self.a_desired_trajectory = np.zeros(CONTROL_N)
+     self.j_desired_trajectory = np.zeros(CONTROL_N)
+ 
++    # --- longtune stop assist hook (module and settings live in /data/longtune) ---
++    self.longtune = None
++    try:
++      import sys
++      if "/data/longtune" not in sys.path:
++        sys.path.append("/data/longtune")
++      from stop_assist import StopAssist
++      self.longtune = StopAssist(dt=self.dt)
++    except Exception:
++      cloudlog.exception("longtune: stop assist not loaded, planner runs stock")
++    if self.longtune is not None:
++      try:
++        self.longtune.attach(self)
++      except Exception:
++        cloudlog.exception("longtune: follow settings not attached, following runs stock")
++
+   @staticmethod
+   def parse_model(model_msg):
+     if (len(model_msg.position.x) == ModelConstants.IDX_N and
+@@ -169,6 +185,17 @@
+       output_a_target = output_a_target_mpc
+       self.output_should_stop = output_should_stop_mpc
+ 
++    # --- longtune stop assist hook: may only lower the accel target and request a stop ---
++    if self.longtune is not None:
++      try:
++        lt_a, lt_stop = self.longtune.update_from_sm(sm, float(v_ego), bool(self.is_e2e(sm)),
++                                                     float(output_a_target), bool(self.output_should_stop))
++        output_a_target = min(output_a_target, lt_a)
++        self.output_should_stop = bool(self.output_should_stop or lt_stop)
++      except Exception:
++        cloudlog.exception("longtune: stop assist failed, disabled until next drive")
++        self.longtune = None
++
+     for idx in range(2):
+       accel_clip[idx] = np.clip(accel_clip[idx], self.prev_accel_clip[idx] - 0.05, self.prev_accel_clip[idx] + 0.05)
+     self.output_a_target = np.clip(output_a_target, accel_clip[0], accel_clip[1])
